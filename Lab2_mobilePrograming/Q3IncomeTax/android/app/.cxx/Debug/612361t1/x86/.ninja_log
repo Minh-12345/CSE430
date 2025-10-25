@@ -1,0 +1,18 @@
+# ninja log v5
+3	52	0	C:/Users/ADMIN/Q3IncomeTax/android/app/.cxx/Debug/612361t1/x86/CMakeFiles/cmake.verify_globs	2d35193b4c95f507
+49	3269	7830282735292461	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/7fda2b74a4acef476d8e9d544def7b27/source/codegen/jni/react/renderer/components/safeareacontext/States.cpp.o	914a4e734e3b95d5
+24	3884	7830282741429498	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/91e9bac61d8a0ac3e420396c7139b7be/codegen/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o	48c2b73f0cf3fbce
+73	4176	7830282744311224	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/a63ac7f42b59fe15799ce6ae83ccfab6/android/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o	9882cf50dddb612e
+66	4274	7830282745309907	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/e07187dec037e409433e5aac4d74c987/renderer/components/safeareacontext/safeareacontextJSI-generated.cpp.o	d65fad233beda164
+19	4746	7830282750024570	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/a3d2196ca156acfe689930a432c0160a/cpp/react/renderer/components/safeareacontext/RNCSafeAreaViewState.cpp.o	99bb6ca86da52c22
+2	4798	7830282750611194	CMakeFiles/appmodules.dir/OnLoad.cpp.o	ae1c15c1b1b8de10
+57	4973	7830282752349409	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/91e9bac61d8a0ac3e420396c7139b7be/codegen/jni/react/renderer/components/safeareacontext/ShadowNodes.cpp.o	4fcb9727552d0954
+30	5182	7830282754408634	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/7fda2b74a4acef476d8e9d544def7b27/source/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o	7b87f1c60ad898d2
+13	5493	7830282757445520	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/3a5c081149d9c189aa5e6a572ac8de3e/react/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o	b252158926d0d44f
+37	5619	7830282758662040	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c98d0272275d4a5f9cf3a4a27ba88eec/jni/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o	70199490ac0e6b47
+5619	5847	7830282761114155	C:/Users/ADMIN/Q3IncomeTax/android/app/build/intermediates/cxx/Debug/612361t1/obj/x86/libreact_codegen_safeareacontext.so	2fc097b98b46f89e
+7	6157	7830282764159822	CMakeFiles/appmodules.dir/C_/Users/ADMIN/Q3IncomeTax/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	6da5d7f5cee059b6
+6157	6249	7830282765210559	C:/Users/ADMIN/Q3IncomeTax/android/app/build/intermediates/cxx/Debug/612361t1/obj/x86/libappmodules.so	4dc8abf07c1a57ba
+5	30	0	C:/Users/ADMIN/Q3IncomeTax/android/app/.cxx/Debug/612361t1/x86/CMakeFiles/cmake.verify_globs	2d35193b4c95f507
+8	28	0	C:/Users/ADMIN/Q3IncomeTax/android/app/.cxx/Debug/612361t1/x86/CMakeFiles/cmake.verify_globs	2d35193b4c95f507
+4	26	0	C:/Users/ADMIN/Q3IncomeTax/android/app/.cxx/Debug/612361t1/x86/CMakeFiles/cmake.verify_globs	2d35193b4c95f507
